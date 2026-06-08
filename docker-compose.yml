@@ -1,0 +1,10 @@
+services:
+  evaluation-harness:
+    build: .
+    ports:
+      - "8503:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
